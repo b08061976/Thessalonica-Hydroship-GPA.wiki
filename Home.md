@@ -10,27 +10,19 @@ No chemicals to mess around with the chemistry of our ocean, no dumping of elect
 
 How it works:
 
-   1: One or more Thessalonica Hydroship vessel operating within a designated Gas Production Area ("GPA") are hooked to a grid of underwater ocean current turbines that generates 24 X 7 X 365 electricity.
-
-    2: This baseload electricity is supplied to an onboard electrolyzer plant to produce hydrogen from seawater.
-
-    3: The electrolysis brine by-product is never discharged, but minerals and metals such as magnesium are extracted from the brine.
-
-    4: The oceans are at the moment over-saturated with carbon dioxide (CO2), this is captured and combined in an off-the-shelf methanation unit to produce non-fossil natural gas product (or RFNBO gas).
-
-   5: The RFNBO gas is produced in non-fossil CNG (Compressed Natural Gas) form for a significantly lower GHG intensity when compared to LNG liquefaction.
+1: One or more Thessalonica Hydroship vessel operating within a designated Gas Production Area ("GPA") are hooked to a grid of underwater ocean current turbines that generates 24 X 7 X 365 electricity.
+2: This baseload electricity is supplied to an onboard electrolyzer plant to produce hydrogen from seawater.
+3: The electrolysis brine by-product is never discharged, but minerals and metals such as magnesium are extracted from the brine.
+4: The oceans are at the moment over-saturated with carbon dioxide (CO2), this is captured and combined in an off-the-shelf methanation unit to produce non-fossil natural gas product (or RFNBO gas).
+5: The RFNBO gas is produced in non-fossil CNG (Compressed Natural Gas) form for a significantly lower GHG intensity when compared to LNG liquefaction.
 
 Commercial Viability:
 
-    1: Each Thessalonica Hydroship GPA is located within 1000 to 350 nautical miles to each intended CNG / Hydrogen demand market. This reduces the transportation cost per MMbtu and associated carbon intensity of the non-fossil CNG and/or Hydrogen gas.
-
-    2: The minerals and metals produced from the electrolysis brine by-product translates into even lower cost of production for the hydrogen and non-fossil RFNBO CNG.
-
-    3: Much of the plant and equipment to implement this, are already proven and matured technology at the commercial production field phase, such as (i) electrolyzers for hydrogen, (ii) equipment to extract CO2 from seawater, (iii) equipment to extract minerals from brine. This high and mature TRL level for the core pieces of the required plant and equipment lowers deployment risks substantially.
-
-    4: The chosen partner for performance validation and operating monitoring for each Thessalonica Hydroship GPA is RINA Italy, the world's oldest marine classification society and highly reputable and well respected third party cargo and vessel inspection authority.
-
-    5: The intended production of non-fossil CNG in addition to hydrogen product creates low market risks, since CNG or natural gas is readily the second largest energy source, after oil, and coal, and since fossil fuels are under pressure to decarbonize or face the risk of being phased down in the future, a RINA inspected, and performance verified, non-fossil CNG produced from Thessalonica Hydroship GPA presents an attractive long-term and strategic market entry for non-fossil fuels.
+1: Each Thessalonica Hydroship GPA is located within 1000 to 350 nautical miles to each intended CNG / Hydrogen demand market. This reduces the transportation cost per MMbtu and associated carbon intensity of the non-fossil CNG and/or Hydrogen gas.
+2: The minerals and metals produced from the electrolysis brine by-product translates into even lower cost of production for the hydrogen and non-fossil RFNBO CNG.
+3: Much of the plant and equipment to implement this, are already proven and matured technology at the commercial production field phase, such as (i) electrolyzers for hydrogen, (ii) equipment to extract CO2 from seawater, (iii) equipment to extract minerals from brine. This high and mature TRL level for the core pieces of the required plant and equipment lowers deployment risks substantially.
+4: The chosen partner for performance validation and operating monitoring for each Thessalonica Hydroship GPA is RINA Italy, the world's oldest marine classification society and highly reputable and well respected third party cargo and vessel inspection authority.
+5: The intended production of non-fossil CNG in addition to hydrogen product creates low market risks, since CNG or natural gas is readily the second largest energy source, after oil, and coal, and since fossil fuels are under pressure to decarbonize or face the risk of being phased down in the future, a RINA inspected, and performance verified, non-fossil CNG produced from Thessalonica Hydroship GPA presents an attractive long-term and strategic market entry for non-fossil fuels.
 
 More Details:
 
@@ -40,11 +32,9 @@ SMS Hydrogen Refinery Hub
 
 A downstream SMS Hydrogen Refinery Hub is located in shallow waters closer to the coast than a far-offshore, deep-water Thessalonica Hydroship GPA. Its downstream functions are as follows:
 
-    1: Receive hydrogen or non-fossil natural gas product from the GPA to convert and refine into required end products such as methanol, ammonia or SAF (sustainable aviation fuel).
-
-    2: The SMS Hydrogen refinery hub operates and gets it's energy supply from a trio of floating solar, offshore wind and tidal energy, this means the total carbon GHG intensity of the end product refined (e-methanol, e-ammonia, SAF) is very low.
-
-    3: The SMS Hydrogen refinery hub is also capable of storing different refined products (e-methanol, e-ammonia, SAF) on this floating SMS Hydrogen platform.
+1: Receive hydrogen or non-fossil natural gas product from the GPA to convert and refine into required end products such as methanol, ammonia or SAF (sustainable aviation fuel).
+2: The SMS Hydrogen refinery hub operates and gets it's energy supply from a trio of floating solar, offshore wind and tidal energy, this means the total carbon GHG intensity of the end product refined (e-methanol, e-ammonia, SAF) is very low.
+3: The SMS Hydrogen refinery hub is also capable of storing different refined products (e-methanol, e-ammonia, SAF) on this floating SMS Hydrogen platform.
 
 Notes:
 
